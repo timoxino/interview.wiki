@@ -1,4 +1,4 @@
-1. Set PROJECT_ID env var:
+1. Set PROJECT_ID env var
 export PROJECT_ID="..."
 2. Add Service Account / Provider to the new repo secrets:
 gcloud iam workload-identity-pools providers describe "my-provider" \
