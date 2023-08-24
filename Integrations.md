@@ -1,1 +1,0 @@
-An umbrella for the integration related pages.
