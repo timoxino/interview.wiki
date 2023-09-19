@@ -11,4 +11,4 @@ export WORKLOAD_IDENTITY_POOL_ID="..."
 gcloud iam service-accounts add-iam-policy-binding "GITHUB_SERVICE_ACCOUNT@${PROJECT_ID}.iam.gserviceaccount.com" \
   --project="${PROJECT_ID}" \
   --role="roles/iam.workloadIdentityUser" \
-  --member="principalSet://iam.googleapis.com/${WORKLOAD_IDENTITY_POOL_ID}/attribute.repository/${REPO}"
+  --member="principalSet://iam.googleapis.com/${WORKLOAD_IDENTITY_POOL_ID}/attribute.repository/${USER-REPO}"
